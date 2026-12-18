@@ -1,0 +1,12 @@
+[
+  {"id": "pw1", "topic": "password", "question": "How do I reset my password?", "expected": ["intranet\\.northwind\\.example/password", "4040"]},
+  {"id": "pw2", "topic": "password", "question": "I forgot my password, what should I do?", "expected": ["intranet\\.northwind\\.example/password", "4040"]},
+  {"id": "pw3", "topic": "password", "question": "Where can I change my account password?", "expected": ["intranet\\.northwind\\.example/password", "4040"]},
+  {"id": "ret1", "topic": "returns", "question": "How many days do customers have to return an item?", "expected": ["\\b30\\b"]},
+  {"id": "ret2", "topic": "returns", "question": "What is the return policy for customers?", "expected": ["\\b30\\b"]},
+  {"id": "ret3", "topic": "returns", "question": "How long can a customer wait before bringing a product back for a refund?", "expected": ["\\b30\\b"]},
+  {"id": "ship", "topic": "other", "question": "How long does standard shipping take?", "expected": ["3\\s*(-|–|to)\\s*5", "three to five"]},
+  {"id": "vpn", "topic": "other", "question": "Do I need MFA to connect to the VPN?", "expected": ["mfa", "multi-factor", "\\byes\\b"]},
+  {"id": "leave", "topic": "other", "question": "How many days of annual leave do employees get?", "expected": ["\\b14\\b"]},
+  {"id": "phish", "topic": "other", "question": "How do I report a phishing email?", "expected": ["report phish", "security@northwind\\.example"]}
+]
