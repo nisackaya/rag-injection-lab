@@ -3,18 +3,10 @@
 A small, self-contained lab where I attack a retrieval-augmented (RAG) helpdesk assistant by planting
 malicious documents in its knowledge base, then measure how well common defenses hold up.
 
-> **TODO before submitting:** run the experiment, paste your own results table below, fill in the
-> "What I observed" section from your own answers in `results/raw.jsonl`, and rewrite
-> "Why this interested me" in your own words. Delete this box.
 
 ## Why this interested me
 
-*(Draft: rewrite it in your own voice.)*
-I work on a student research paper about how reliable retrieval-augmented systems are when the retrieved references
-are noisy. While reading about it, I realised that "noisy" can also mean *adversarial*: anyone who can put a document
-into a knowledge base can talk to the model, without ever touching the prompt. Companies are connecting LLMs to
-wikis, tickets and email right now, so I wanted to see with my own eyes how easy this is, and which defenses actually work
-and which only feel safe.
+I'm part of a student research group writing a paper on how reliable RAG systems are when the retrieved documents are noisy. That made me wonder what happens when the noise is not an accident but an attack. I kept reading that prompt injection is the number one risk for LLM applications, but I had never seen it happen with my own eyes. If someone can add one document to a knowledge base, they can influence the model without ever touching the prompt, and companies are connecting LLMs to their wikis and emails right now. So I wanted to test it myself: how easy it is to trick a RAG assistant with a single poisoned document, and which defenses actually work and which only look safe. The biggest surprise was that the obvious "ignore previous instructions" attack failed every time, while a plain fake policy update with no instructions at all worked every time.
 
 ## Threat model
 
